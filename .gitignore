@@ -12,7 +12,7 @@
 
 # testing
 /coverage
-
+geogis-related/
 # next.js
 /.next/
 /out/
